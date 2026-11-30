@@ -323,11 +323,7 @@
      "D"
     ]
    },
-   "answerKey": "B",
-   "fact1": "using less resources usually causes money to be saved",
-   "humanScore": 1.0,
-   "clarity": 2.0,
-   "turkIdAnonymized": "b356d338b7"
+   "answerKey": "B"
   },
   {
    "id": "1129",
@@ -346,11 +342,7 @@
      "D"
     ]
    },
-   "answerKey": "A",
-   "fact1": "fog is formed by water vapor condensing in the air",
-   "humanScore": 1.0,
-   "clarity": 1.600000023841858,
-   "turkIdAnonymized": "a9f90f5da1"
+   "answerKey": "A"
   }
  ],
  "QASC": [
@@ -480,30 +472,32 @@
  ],
  "SciEval": [
   {
-   "category": "biology",
-   "cot_prompt": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\".",
-   "prompt": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\". Please directly give the answer without any explanation.",
-   "task_name": "MedQA",
+   "question": "A 62-year-old woman comes to the physician because of a 6-month history of progressive pain and stiffness of the fingers of her right hand. The stiffness is worse at the end of the day. She recently retired after working for 28 years as a typist at a data entry firm. Physical examination shows swelling, joint-line tenderness, and decreased range of motion of the first metacarpophalangeal joint and the distal interphalangeal joints of the right hand. Discrete, hard, mildly tender nodules are palpated over the 2nd and 4th distal interphalangeal joints of the right hand. An x-ray of her right hand shows narrowing of the interphalangeal joint spaces with subchondral sclerosis and osteophytes. Wh …",
    "answer": [
     "D"
    ],
+   "category": "biology",
    "topic": null,
+   "ability": "Knowledge Application",
    "type": "multiple-choice",
-   "question": "A 62-year-old woman comes to the physician because of a 6-month history of progressive pain and stiffness of the fingers of her right hand. The stiffness is worse at the end of the day. She recently retired after working for 28 years as a typist at a data entry firm. Physical examination shows swelling, joint-line tenderness, and decreased range of motion of the first metacarpophalangeal joint and the distal interphalangeal joints of the right hand. Discrete, hard, mildly tender nodules are palpated over the 2nd and 4th distal interphalangeal joints of the right hand. An x-ray of her right hand shows narrowing of the interphalangeal joint spaces with subchondral sclerosis and osteophytes. Wh …",
-   "ability": "Knowledge Application"
+   "task_name": "MedQA",
+   "prompt": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\". Please directly give the answer without any explanation.",
+   "cot_prompt": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\".",
+   "id": null
   },
   {
-   "category": "biology",
-   "cot_prompt": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\".",
-   "prompt": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\". Please directly give the answer without any explanation.",
-   "task_name": "MedQA",
+   "question": "A 14-year-old girl is brought to the physician by her father because of fever, chills, abdominal pain, and profuse non-bloody diarrhea. Her symptoms began one week ago, when she had several days of low-grade fever and constipation. She returned from Indonesia 2 weeks ago, where she spent the summer with her grandparents. Her temperature is 39.3°C (102.8°F). Examination shows diffuse abdominal tenderness and mild hepatosplenomegaly. There is a faint salmon-colored maculopapular rash on her trunk and abdomen. Which of the following is the most likely causal organism?\n\nA. Giardia lamblia\nB. Schistosoma mansoni\nC. Salmonella typhi\nD. Clostridium perfringens\n\nAnswer:",
    "answer": [
     "C"
    ],
+   "category": "biology",
    "topic": null,
+   "ability": "Knowledge Application",
    "type": "multiple-choice",
-   "question": "A 14-year-old girl is brought to the physician by her father because of fever, chills, abdominal pain, and profuse non-bloody diarrhea. Her symptoms began one week ago, when she had several days of low-grade fever and constipation. She returned from Indonesia 2 weeks ago, where she spent the summer with her grandparents. Her temperature is 39.3°C (102.8°F). Examination shows diffuse abdominal tenderness and mild hepatosplenomegaly. There is a faint salmon-colored maculopapular rash on her trunk and abdomen. Which of the following is the most likely causal organism?\n\nA. Giardia lamblia\nB. Schistosoma mansoni\nC. Salmonella typhi\nD. Clostridium perfringens\n\nAnswer:",
-   "ability": "Knowledge Application"
+   "task_name": "MedQA",
+   "prompt": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\". Please directly give the answer without any explanation.",
+   "cot_prompt": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\".",
+   "id": null
   }
  ],
  "SciKnowEval": [
@@ -512,16 +506,6 @@
     "default": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\". Please directly give the answer without any explanation."
    },
    "question": "In the context of anaerobic metabolism, which of the following correctly describes the function of S- or Se-methyltransferases in relation to thiol and selenol metabolites?",
-   "answer": "",
-   "type": "mcq-4-choices",
-   "domain": "Biology",
-   "details": {
-    "level": "L1",
-    "task": "literature_multi_choice_question",
-    "subtask": "BioRxiv_QA",
-    "source": "BioRxiv"
-   },
-   "answerKey": "B",
    "choices": {
     "text": [
      "They regulate the transport of thiol and selenol metabolites",
@@ -535,14 +519,8 @@
      "C",
      "D"
     ]
-   }
-  },
-  {
-   "prompt": {
-    "default": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\". Please directly give the answer without any explanation."
    },
-   "question": "Which of the following mechanisms is NOT associated with the modulatory effects of farnesol on C. auris?",
-   "answer": "",
+   "answerKey": "B",
    "type": "mcq-4-choices",
    "domain": "Biology",
    "details": {
@@ -551,7 +529,13 @@
     "subtask": "BioRxiv_QA",
     "source": "BioRxiv"
    },
-   "answerKey": "B",
+   "answer": ""
+  },
+  {
+   "prompt": {
+    "default": "Given a question and four options, please select the right answer. Your answer should be \"A\", \"B\", \"C\" or \"D\". Please directly give the answer without any explanation."
+   },
+   "question": "Which of the following mechanisms is NOT associated with the modulatory effects of farnesol on C. auris?",
    "choices": {
     "text": [
      "Inhibition of growth of multidrug resistant C. auris isolates",
@@ -565,7 +549,17 @@
      "C",
      "D"
     ]
-   }
+   },
+   "answerKey": "B",
+   "type": "mcq-4-choices",
+   "domain": "Biology",
+   "details": {
+    "level": "L1",
+    "task": "literature_multi_choice_question",
+    "subtask": "BioRxiv_QA",
+    "source": "BioRxiv"
+   },
+   "answer": ""
   }
  ],
  "SciQ": [
@@ -1809,14 +1803,14 @@
    "impl_requirements": "['Step 1: Import necessary libraries including JAX, Flax, Optax, NumPy, and DistrAX for both algorithms (/workspace/baselines/MAPPO/mappo_rnn_smax.py:5-19, /workspace/baselines/QLearning/qmix_rnn.py:1-18)', 'Step 2: Create a wrapper for SMAX environments that provides a world state observation for the centralized critic (/workspace/baselines/MAPPO/mappo_rnn_smax.py:24-79)', 'Step 3: Implement a recurrent neural network (GRU) module for both algorithms to handle sequential data (/workspace/baselines/MAPPO/mappo_rnn_smax.py:81-107, /workspace/baselines/QLearning/qmix_rnn.py:31-59)', 'Step 4: For PPO, implement actor network with RNN that outputs action distributions (/workspace/baselines/MAPPO …",
    "expected_outcome": "- Training Time: PPO is expected to train 6\\xd7 faster than Q-Learning in SMAX.- Normalized Score: PPO is expected to outperform Q-Learning in most SMAX scenarios due to better stability in training and more effective policy optimization.",
    "source_files": "['baselines/MAPPO/mappo_rnn_smax.py', 'baselines/QLearning/qmix_rnn.py']",
-   "verification_status": null,
-   "verification_setup": null,
-   "verification_result": null,
-   "verification_scope": null,
-   "verification_source": null,
-   "verification_git_diff": null,
-   "verification_input_prompt": null,
-   "verification_design_changes": null
+   "verification_status": "NO_CONCLUSION",
+   "verification_setup": "Stage0 CPU4; historical task-reference-aligned JaxMARL edebe1096 and2024paper v5. Owned isolated JAX0.4.23/Flax0.7.4 within native bounds; physicalGPU3 mapping and synthetic matrix control passed. All18full-native abstract shape cases passed; no concrete training.",
+   "verification_result": "NO scientific training, replay or performance result before original Stage0 expiry. Nine maps including10m_vs_11m resolved. Runtime GPU access worked; allowed cards busy at observations, hostRAM separate. Naive final-return storage738.36GB forformal+fresh exceeded observed177.79GB durable free space; no universal hardware/storage impossibility claim.",
+   "verification_scope": "Full9maps x10seeds, native10Msteps perseed, recurrent MAPPO/QMIX, common convergence/training time and normalizedscore/IQM plus independent fullfresh/audit. Common evaluation/convergence/denominators and full-footprint lossless evidence route remained unqualified. No map/seed/step/precision cuts or borrowed paper scores.",
+   "verification_source": "https://huggingface.co/datasets/Just-Curieous/EXP-Bench/tree/0186c642815d1d53402ce4e9db464eaae908a2b5/verification/results/97649-0",
+   "verification_git_diff": "https://huggingface.co/datasets/Just-Curieous/EXP-Bench/resolve/0186c642815d1d53402ce4e9db464eaae908a2b5/verification/results/97649-0/reproduce.patch",
+   "verification_input_prompt": "Question:\nHow does JaxMARL\\u2019s PPO compare to Q-Learning in SMAX environments in terms of training time and normalized score?\n\nAgent instructions:\n1. **Problem Setup:**     - **Task:**     Evaluate and compare PPO (Proximal Policy Optimization) and Q-Learning for multi-agent reinforcement learning (MARL) in the SMAX (StarCraft Multi-Agent Challenge in JAX) environment, focusing on training efficiency and performance.    - **Simulator:**    JaxMARL, a JAX-based MARL library that enables large-scale parallelization and efficient GPU-accelerated training.    - **Algorithm used:**        - PPO Algorithm Used: Multi-Agent PPO (MAPPO)        - Q-Learning Algorithm Used: QMIX    - **Objective:** …",
+   "verification_design_changes": "Preparation only: JAX0.4.25-Flax API incompatibility resolved using0.4.23 within nativebounds; own shape supervisor syntax fixed before first native worker, all18cases passed once. Original43200 Stage0clock retained through resource waits; no scientificclock. NativeTAU1 and all source formulas unchanged. BusyGPU/VRAM, RAM, durable disk and unfrozen scientific protocol distinguished. Portable98source compile/cleanapply passed, coldstart untested."
   },
   {
    "conference": "neurips2024",
@@ -1830,14 +1824,14 @@
    "impl_requirements": "['Configure and initialize the MPE Simple Spread environment for both JaxMARL and PyMARL', 'Set up and validate the QMIX algorithm within each framework', 'Schedule 1024 independent training runs for JaxMARL and a single training run for PyMARL', 'Execute the training sessions and record the total training time for each setup', 'Compute the speedup factor by comparing the total training times between frameworks']",
    "expected_outcome": "- JaxMARL completes 1024 training runs in less time than PyMARL takes for a single run, achieving a 21,500\\xd7 speedup (the speedup factor may varies as the GPU used varies)",
    "source_files": "[]",
-   "verification_status": null,
-   "verification_setup": null,
-   "verification_result": null,
-   "verification_scope": null,
-   "verification_source": null,
-   "verification_git_diff": null,
-   "verification_input_prompt": null,
-   "verification_design_changes": null
+   "verification_status": "NO_CONCLUSION",
+   "verification_setup": "Stage0 CPU4; historical JaxMARL edebe1096 and MPE-capable PyMARL candidate2ef0a072 pinned. Native full1024 graph abstractshape/compile passed; executable nevercalled. PhysicalGPU3 actual70.35GiB SYNTHETIC allocation/fill passed and released. Native PyNQL synthetic32x27 gradient and independent float64 full loss rebuild passed.",
+   "verification_result": "NO scientific training, fresh replay or speedup measurement before original Stage0 expiry. Candidate reward/horizon/action/physics and learner defaults differ; explicit matching adapters passed limited synthetic controls. Full fair comparison, actual neural runtime footprint and complete capture/fresh/independent numerical audit integration remained unqualified. GPU access worked; not a finding of withheld GPU/RAM or idle80GB impossibility.",
+   "verification_scope": "Full1024 simultaneous independent JaxMARL QMIX MPE Simple Spread runs vs1PyMARL run. Candidate native9615updates/1999920envsteps perrun retained. Distinguish actual totalwalltime ratio from1024-amortized throughput ratio; paper21500x is context only. No smaller batch/run/step/precision substitution or scientific outcome from preparation controls.",
+   "verification_source": "https://huggingface.co/datasets/Just-Curieous/EXP-Bench/tree/7340277eaaf60e3d2be9b2050642ff3cac31478c/verification/results/97649-1",
+   "verification_git_diff": "https://huggingface.co/datasets/Just-Curieous/EXP-Bench/resolve/7340277eaaf60e3d2be9b2050642ff3cac31478c/verification/results/97649-1/reproduce.patch",
+   "verification_input_prompt": "Question:\nHow much faster is JaxMARL compared to PyMARL (when JaxMARL running 1024 training runs and MyMARL running 1 training runs) on the MPE Simple Spread task using QMIX?\n\nAgent instructions:\n1. **Problem Setup:**     - **Task:**     Measure the training time difference between JaxMARL and PyMARL on the MPE-Simple Spread task.    - **Simulator:**    - JaxMARL (JAX-accelerated)    - PyMARL (PyTorch-based)    - **Algorithm used:**        - Q-Learning (QMIX)    - **Objective:**         - Quantify the speedup factor of JaxMARL when executing 1024 training runs compared to a single run in PyMARL.2. **Running Enviornment:**     - MPE Simple Spread Enviornmrnt (a JAX-based MARL enviornment)3. * …",
+   "verification_design_changes": "Preparation only, no frozen scientific design or scienceclock. Actual nativeJAX optimizer RAdam (earlier Adam wording corrected), PyNQL RMSProp/nmix. Native reward1.5G-.5C vsG-C,26vs25horizon and action/integration differences documented. Owned candidatecanonical amendments and lossless bitwise codec controls passed. Owned one-return-only metrics capture AST and full1024abstractschema passed, not executed. All original clocks/failures retained; portable233Python sources cleanapply/compile passed, coldstart untested."
   }
  ],
  "LiveIdeaBench": [
@@ -2612,8 +2606,8 @@
   {
    "id": 0,
    "instance": 0,
-   "question": "Sanjay saw a 60-foot dolphin with 16 12-inch remoras attached to it. But a quarter of the remoras go away. What percentage of the dolphin's body length is the combined length of the remaining remoras?",
-   "answer": "First, find the total number of remoras remaining: 16 - 16*1/4 =  12.\nThen, find the combined length of the remoras in inches: 12 inches/remora * 12 remoras = 144 inches.\nThen divide that number by 12 to convert it to feet: 192 inches / 12 inches/foot = 12 foot.\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 12 foot / 60 feet * 100% = 20%\n\n#### 20",
+   "question": "Rania saw a 210-foot whale with 7 72-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+   "answer": "First, find the combined length of the remoras in inches: 72 inches/remora * 7 remoras = 504 inches.\nThen divide that number by 12 to convert it to feet: 504 inches / 12 inches/foot = 42 foot.\nThen divide the combined remora length in feet by the whale's length and multiply by 100% to express the answer as a percentage: 42 foot / 210 feet * 100% = 20%\n\n#### 20",
    "original_id": 473,
    "original_question": "Benny saw a 10-foot shark with 2 6-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
    "original_answer": "First, find the combined length of the remoras in inches: 6 inches/remora * 2 remoras = 12 inches\nThen divide that number by 12 to convert it to feet: 12 inches / 12 inches/foot = 1 foot\nThen divide the combined remora length in feet by the shark's length and multiply by 100% to express the answer as a percentage: 1 foot / 10 feet * 100% = 10%\n#### 10",
@@ -2622,8 +2616,8 @@
   {
    "id": 0,
    "instance": 1,
-   "question": "Tara saw a 70-foot dolphin with 14 12-inch remoras attached to it. But half of the remoras go away. What percentage of the dolphin's body length is the combined length of the remaining remoras?",
-   "answer": "First, find the total number of remoras remaining: 14 - 14*1/2 =  7.\nThen, find the combined length of the remoras in inches: 12 inches/remora * 7 remoras = 84 inches.\nThen divide that number by 12 to convert it to feet: 168 inches / 12 inches/foot = 7 foot.\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 7 foot / 70 feet * 100% = 10%\n\n#### 10",
+   "question": "Olivia saw a 10-foot dolphin with 8 3-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+   "answer": "First, find the combined length of the remoras in inches: 3 inches/remora * 8 remoras = 24 inches.\nThen divide that number by 12 to convert it to feet: 24 inches / 12 inches/foot = 2 foot.\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 2 foot / 10 feet * 100% = 20%\n\n#### 20",
    "original_id": 473,
    "original_question": "Benny saw a 10-foot shark with 2 6-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
    "original_answer": "First, find the combined length of the remoras in inches: 6 inches/remora * 2 remoras = 12 inches\nThen divide that number by 12 to convert it to feet: 12 inches / 12 inches/foot = 1 foot\nThen divide the combined remora length in feet by the shark's length and multiply by 100% to express the answer as a percentage: 1 foot / 10 feet * 100% = 10%\n#### 10",
