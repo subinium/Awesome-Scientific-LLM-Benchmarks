@@ -2945,5 +2945,13 @@
    "simulation_csv_filename": "10.1M, 5.6 M, Modified Gravity 1.97.csv",
    "simulation_csv_content": "\"time,star1_x,star1_y,star1_z,star2_x,star2_y,star2_z\\n18000.0,51067001900.85127,101662962979.87306,"
   }
+ ],
+ "AAAR-1.0": [
+  {
+   "pdf": "<image/binary>"
+  },
+  {
+   "pdf": "<image/binary>"
+  }
  ]
 }
