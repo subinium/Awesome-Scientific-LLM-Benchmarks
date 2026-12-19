@@ -27,6 +27,26 @@
   task_type: "MCQ"
   metrics: ["accuracy"]
   modality: "text"
+- name: "AI4Sci-Bench"
+  domain: "General"
+  subdomain: "scientific-research"
+  paper_title: "AI4Sci-Bench: End-To-End Science Tasks for AI Agents"
+  arxiv_id: "2612.13502"
+  paper_url: "https://arxiv.org/abs/2612.13502"
+  github: "scaleapi/ai4sci-benchmark-public"
+  org: "Scale AI"
+  major_lab: false
+  year: 2026
+  description: "Agents analyze raw data in 100 tasks spanning biology, chemistry, materials, health, physics, mathematics and neuroscience, with code rerun against expert references."
+  hf_dataset: "ScaleAI/AI4SCI-bench"
+  license: "CC-BY-4.0"
+  size: 100
+  access: "gated"
+  task_type: "agentic"
+  metrics: ["pass@1", "pass@3"]
+  modality: "code"
+  leaderboard_url: "https://labs.scale.com/leaderboard/ai4sci"
+  homepage_url: "https://labs.scale.com/papers/ai4sci"
 - name: "ARB"
   domain: "General"
   subdomain: "multi-domain-reasoning"
@@ -711,6 +731,22 @@
   task_type: "proof"
   metrics: ["pass-rate"]
   modality: "text"
+- name: "First Proof"
+  domain: "Math"
+  subdomain: "research-math"
+  paper_title: "First Proof"
+  arxiv_id: "2602.05192"
+  paper_url: "https://arxiv.org/abs/2602.05192"
+  github: null
+  org: "First Proof Project"
+  major_lab: false
+  year: 2026
+  description: "Mathematicians pose unpublished problems from their own research and evaluate AI-generated proofs, using blind expert review in the second round."
+  access: "open"
+  task_type: "proof"
+  metrics: ["problems solved"]
+  modality: "text"
+  homepage_url: "https://1stproof.org/"
 - name: "FormalMATH"
   domain: "Math"
   subdomain: "formal-proof"
@@ -1135,6 +1171,24 @@
   modality: "text"
   leaderboard_url: "https://omni-math.github.io/"
   homepage_url: "https://omni-math.github.io/"
+- name: "ProcessBench"
+  domain: "Math"
+  subdomain: "error-detection"
+  paper_title: "ProcessBench: Identifying Process Errors in Mathematical Reasoning"
+  arxiv_id: "2412.06559"
+  paper_url: "https://arxiv.org/abs/2412.06559"
+  github: "QwenLM/ProcessBench"
+  org: "Qwen / Alibaba"
+  major_lab: false
+  year: 2024
+  description: "Models must locate the first erroneous step or certify that a solution is correct across 3,400 expert-annotated mathematical solutions."
+  hf_dataset: "Qwen/ProcessBench"
+  license: "Apache-2.0"
+  size: 3400
+  access: "open"
+  task_type: "QA"
+  metrics: ["F1"]
+  modality: "text"
 - name: "ProofBench"
   domain: "Math"
   subdomain: "formal-proof"
@@ -1170,6 +1224,24 @@
   task_type: "proof"
   metrics: ["accuracy", "BLEU"]
   modality: "text"
+- name: "ProverBench"
+  domain: "Math"
+  subdomain: "formal-proof"
+  paper_title: "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition"
+  arxiv_id: "2504.21801"
+  paper_url: "https://arxiv.org/abs/2504.21801"
+  github: null
+  org: "DeepSeek"
+  major_lab: false
+  year: 2025
+  description: "Evaluates formal proof generation in Lean 4 on 15 AIME problems and 310 exercises from undergraduate textbooks and tutorials."
+  hf_dataset: "deepseek-ai/DeepSeek-ProverBench"
+  size: 325
+  access: "open"
+  task_type: "proof"
+  metrics: ["pass rate"]
+  modality: "code"
+  homepage_url: "https://github.com/deepseek-ai/DeepSeek-Prover-V2#3-proverbench-formalization-of-aime-and-textbook-problems"
 - name: "Putnam-AXIOM"
   domain: "Math"
   subdomain: "competition"
@@ -1424,6 +1496,22 @@
   task_type: "agentic"
   metrics: ["executability", "relative error"]
   modality: "code"
+- name: "FrontierPhysics"
+  domain: "Physics"
+  subdomain: "physics-research"
+  paper_title: "FrontierPhysics: Evaluating Agents for End-to-End Physics Research"
+  arxiv_id: "2611.06910"
+  paper_url: "https://arxiv.org/abs/2611.06910"
+  github: null
+  org: "BenchFlow"
+  major_lab: false
+  year: 2026
+  description: "Agents run analyses and write manuscripts for 56 tasks across nine physics fields, including the 54 tasks that Artificial Analysis runs without GPUs."
+  size: 56
+  task_type: "agentic"
+  metrics: ["pass@1", "pass@3"]
+  modality: "code"
+  leaderboard_url: "https://www.benchflow.ai/frontierphysics"
 - name: "Gravity-Bench-v1"
   domain: "Physics"
   subdomain: "physics-discovery"
@@ -1715,6 +1803,25 @@
   task_type: "generation"
   metrics: ["accuracy", "precision", "recall", "F1", "refusal-rate"]
   modality: "text"
+- name: "ether0-benchmark"
+  domain: "Chemistry"
+  subdomain: "molecular-reasoning"
+  paper_title: "Training a Scientific Reasoning Model for Chemistry"
+  arxiv_id: "2506.17238"
+  paper_url: "https://arxiv.org/abs/2506.17238"
+  github: null
+  org: "FutureHouse"
+  major_lab: false
+  year: 2025
+  description: "FutureHouse's held-out test set contains 325 automatically graded problems on molecular design, property prediction and reaction reasoning using SMILES."
+  hf_dataset: "futurehouse/ether0-benchmark"
+  license: "CC-BY-4.0"
+  size: 325
+  access: "open"
+  task_type: "generation"
+  metrics: ["accuracy"]
+  modality: "text"
+  homepage_url: "https://github.com/Future-House/ether0"
 - name: "MaCBench"
   domain: "Chemistry"
   subdomain: "multimodal"
@@ -1733,6 +1840,22 @@
   task_type: "VQA"
   metrics: ["multiple_choice_grade", "exact_string_match", "mae"]
   modality: "multimodal"
+- name: "MedChemBench"
+  domain: "Chemistry"
+  subdomain: "medicinal-chemistry"
+  paper_title: "MedChemBench: Evaluating complex multimodal reasoning in medicinal chemistry"
+  arxiv_id: null
+  paper_url: "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf"
+  github: null
+  org: "OpenAI"
+  major_lab: true
+  year: 2026
+  description: "Uses 99 problems drawn from 117 papers and patents to assess how models interpret molecular structures, select compounds and predict properties."
+  size: 99
+  task_type: "open-ended"
+  metrics: ["mean score"]
+  modality: "multimodal"
+  homepage_url: "https://openai.com/index/introducing-medchembench/"
 - name: "MolCap-Arena"
   domain: "Chemistry"
   subdomain: "molecule-captioning"
@@ -2029,6 +2152,22 @@
   modality: "multimodal"
 
 # ---------- Biology ---------------------------
+- name: "AnfinsenBench"
+  domain: "Biology"
+  subdomain: "protein-folding"
+  paper_title: "AI Agents Are Closer to Protein Folding Than They Appear"
+  arxiv_id: null
+  paper_url: "https://ligo.bio/posts/agents-closer-to-protein-folding/"
+  github: null
+  org: "Ligo Biosciences"
+  major_lab: false
+  year: 2026
+  description: "Coding agents tackle 730 tasks across 340 protein systems, spanning contact prediction, structure reconstruction and end-to-end folding."
+  size: 730
+  task_type: "agentic"
+  metrics: ["mean reward"]
+  modality: "code"
+  leaderboard_url: "https://ligo.bio/leaderboards/anfinsenbench/"
 - name: "AssayBench"
   domain: "Biology"
   subdomain: "phenotypic-screen-prediction"
@@ -2048,6 +2187,55 @@
   metrics: ["adjusted nDCG@100"]
   modality: "text"
   homepage_url: "https://genentech.github.io/AssayBench/"
+- name: "BenchBench-Cloning"
+  domain: "Biology"
+  subdomain: "molecular-biology"
+  paper_title: "BenchBench-Cloning: Evaluating Molecular Cloning Design and Protocol Development"
+  arxiv_id: "2610.33355"
+  paper_url: "https://arxiv.org/abs/2610.33355"
+  github: null
+  org: "Benchling / DNAForge"
+  major_lab: false
+  year: 2026
+  description: "Evaluates agents on 65 molecular cloning design tasks drawn from papers and lab notebooks using simulation and task-specific checks."
+  size: 65
+  task_type: "agentic"
+  metrics: ["pass rate"]
+  modality: "text"
+  leaderboard_url: "https://www.benchling.com/benchbench/cloning"
+  homepage_url: "https://www.benchling.com/blog/how-good-is-ai-at-molecular-biology"
+- name: "BenchBench-Protocol"
+  domain: "Biology"
+  subdomain: "protocols"
+  paper_title: "BenchBench-Protocol: Evaluating Real-World Wet-Lab Protocol Reasoning and Modification"
+  arxiv_id: "2608.23898"
+  paper_url: "https://arxiv.org/abs/2608.23898"
+  github: null
+  org: "Benchling"
+  major_lab: false
+  year: 2026
+  description: "Expert rubrics assess how well models handle 149 modification requests based on scientists' edits to 96 published laboratory protocols."
+  size: 149
+  task_type: "open-ended"
+  metrics: ["mean normalized rubric score"]
+  modality: "text"
+  leaderboard_url: "https://www.benchling.com/benchbench/protocol"
+  homepage_url: "https://www.benchling.com/blog/can-llms-work-in-the-wet-lab"
+- name: "BioBasicsBench"
+  domain: "Biology"
+  subdomain: "lab-data-interpretation"
+  paper_title: "Measuring how AI agents handle everyday wet-lab science"
+  arxiv_id: null
+  paper_url: "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/"
+  github: null
+  org: "OpenAI / Ligo Biosciences"
+  major_lab: true
+  year: 2026
+  description: "Tests whether agents can interpret raw laboratory images and measurements, spot errors and recognize insufficient evidence across 100 tasks in five areas."
+  size: 100
+  task_type: "agentic"
+  metrics: ["mean reward"]
+  modality: "multimodal"
 - name: "BioCoder"
   domain: "Biology"
   subdomain: "code-generation"
@@ -2146,14 +2334,14 @@
   org: "Anthropic"
   major_lab: true
   year: 2026
-  description: "99 expert-written bioinformatics tasks over raw datasets, judged on the final biological conclusion, not the path."
-  hf_dataset: "Anthropic/BioMysteryBench-preview"
+  description: "Agents draw biological conclusions from anonymized data in 90 bioinformatics problems retained after the v11 answer-key audit."
+  hf_dataset: "Anthropic/BioMysteryBench-full"
   license: "CC-BY-4.0"
-  size: 99
-  access: "request"
-  task_type: "open-ended"
+  size: 90
+  access: "gated"
+  task_type: "agentic"
   metrics: ["accuracy", "solve consistency (k/5)"]
-  modality: "text"
+  modality: "code"
 - name: "BioPlanner"
   domain: "Biology"
   subdomain: "protocols"
@@ -2209,6 +2397,43 @@
   metrics: ["accuracy"]
   modality: "multimodal"
   homepage_url: "https://www.futurehouse.org/research-announcements/bixbench"
+- name: "BixBench-Hypothesis"
+  domain: "Biology"
+  subdomain: "bioinformatics-agent"
+  paper_title: "Accelerating Science at Scale"
+  arxiv_id: null
+  paper_url: "https://edisonscientific.com/news/accelerating-science-at-scale"
+  github: null
+  org: "Edison Scientific"
+  major_lab: false
+  year: 2026
+  description: "Agents analyze biological datasets in Python or R and weigh the evidence for or against a hypothesis in 53 rubric-scored tasks."
+  hf_dataset: "EdisonScientific/bixbench_hypothesis"
+  size: 53
+  access: "gated"
+  task_type: "agentic"
+  metrics: ["rubric score"]
+  modality: "code"
+- name: "BixBench3"
+  domain: "Biology"
+  subdomain: "bioinformatics-agent"
+  paper_title: "BixBench3: Benchmarking AI agents on research-study-scale computational biology tasks"
+  arxiv_id: "2608.25286"
+  paper_url: "https://arxiv.org/abs/2608.25286"
+  github: "EdisonScientific/BixBench3"
+  org: "Edison Scientific"
+  major_lab: false
+  year: 2026
+  description: "Agents reproduce 20 computational biology studies from raw data, with automated checks of 138 outputs against published results."
+  hf_dataset: "EdisonScientific/BixBench3"
+  license: "CC-BY-SA-4.0"
+  size: 20
+  access: "gated"
+  task_type: "agentic"
+  metrics: ["mean task score"]
+  modality: "code"
+  leaderboard_url: "https://advances.edisonscientific.com/benchmarks/bixbench3/overall/"
+  homepage_url: "https://advances.edisonscientific.com/research/bixbench3-benchmarking-study-scale-computational-biology/"
 - name: "CellVoyager"
   domain: "Biology"
   subdomain: "bioinformatics-agent"
@@ -2226,6 +2451,61 @@
   metrics: ["analysis prediction accuracy/recall", "expert rating"]
   modality: "code"
   homepage_url: "https://cellvoyager.org"
+- name: "CompBioBench"
+  domain: "Biology"
+  subdomain: "bioinformatics-agent"
+  paper_title: "Agentic systems are adept at solving well-scoped, verifiable problems in computational biology"
+  arxiv_id: null
+  paper_url: "https://doi.org/10.64898/2026.04.06.716850"
+  github: "Genentech/compbiobench-runner"
+  org: "Genentech / Roche"
+  major_lab: false
+  year: 2026
+  description: "Agents find data, select tools and write code to answer 100 verifiable questions in genomics, transcriptomics, epigenomics, single-cell biology and human genetics."
+  hf_dataset: "Genentech/compbiobench-data-v1"
+  license: "CC-BY-4.0"
+  size: 100
+  access: "open"
+  task_type: "agentic"
+  metrics: ["accuracy"]
+  modality: "code"
+  leaderboard_url: "https://huggingface.co/spaces/Genentech/compbiobench-leaderboard-v1"
+  homepage_url: "https://huggingface.co/collections/Genentech/compbiobench-v1"
+- name: "CryoAnalysisBench"
+  domain: "Biology"
+  subdomain: "structural-biology"
+  paper_title: "CryoAnalysisBench"
+  arxiv_id: null
+  paper_url: "https://cdn.openai.com/pdf/cryoanalysisbench.pdf"
+  github: null
+  org: "OpenAI / Ligo Biosciences"
+  major_lab: true
+  year: 2026
+  description: "Evaluates agents against expert results on 100 cryo-EM tasks covering density map reconstruction, atomic modeling, local resolution improvement and complete workflows."
+  size: 100
+  task_type: "agentic"
+  metrics: ["mean reward"]
+  modality: "multimodal"
+  homepage_url: "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+- name: "DrugDiscoveryBench"
+  domain: "Biology"
+  subdomain: "drug-discovery"
+  paper_title: "DrugDiscoveryBench: Can Coding Agents Assist Early-Stage Drug Discovery?"
+  arxiv_id: null
+  paper_url: "https://static.scale.com/uploads/6691558a94899f2f65a87a75/DrugDiscoveryBench.pdf"
+  github: "scaleapi/DrugDiscoveryBench"
+  org: "Scale AI / Phylo"
+  major_lab: false
+  year: 2026
+  description: "Tests coding agents on 82 expert-written drug discovery tasks spanning target identification, literature retrieval, structure–activity analysis and lead optimization."
+  hf_dataset: "ScaleAI/DrugDiscoveryBench"
+  license: "CC-BY-4.0"
+  size: 82
+  access: "gated"
+  task_type: "agentic"
+  metrics: ["pass rate"]
+  modality: "code"
+  leaderboard_url: "https://labs.scale.com/leaderboard/drugdiscoverybench"
 - name: "GeneBench-Pro"
   domain: "Biology"
   subdomain: "computational-biology"
@@ -2361,14 +2641,15 @@
   org: "FutureHouse (Edison Scientific)"
   major_lab: false
   year: 2026
-  description: "Successor to LAB-Bench with ~1,900 biology-research tasks in realistic contexts (literature, figures, protocols, databases), giving a sharp difficulty jump over LAB-Bench."
-  hf_dataset: "futurehouse/labbench2"
+  description: "The successor to LAB-Bench covers 1,912 biology research tasks, including open-response questions on papers, figures, databases and protocols."
+  hf_dataset: "EdisonScientific/labbench2"
   license: "CC-BY-SA-4.0"
-  size: 1900
+  size: 1912
   access: "gated"
-  task_type: "MCQ"
+  task_type: "open-ended"
   metrics: ["accuracy"]
   modality: "multimodal"
+  leaderboard_url: "https://advances.edisonscientific.com/benchmarks/labbench2/"
 - name: "LifeSciBench"
   domain: "Biology"
   subdomain: "life-science-research"
@@ -2403,6 +2684,89 @@
   task_type: "MCQ"
   metrics: ["accuracy"]
   modality: "text"
+- name: "scBench"
+  domain: "Biology"
+  subdomain: "single-cell-analysis"
+  paper_title: "scBench: Evaluating AI Agents on Single-Cell RNA-seq Analysis"
+  arxiv_id: "2602.09063"
+  paper_url: "https://arxiv.org/abs/2602.09063"
+  github: "latchbio/scbench"
+  org: "LatchBio"
+  major_lab: false
+  year: 2026
+  description: "The V1 evaluation (SingleCellBench) tests agents on 195 single-cell RNA-seq analysis tasks with deterministic checks of structured results."
+  size: 195
+  task_type: "agentic"
+  metrics: ["pass rate"]
+  modality: "code"
+  leaderboard_url: "https://benchmarks.bio/scbench"
+- name: "SpatialBench"
+  domain: "Biology"
+  subdomain: "spatial-transcriptomics"
+  paper_title: "SpatialBench: Can Agents Analyze Real-World Spatial Biology Data?"
+  arxiv_id: "2512.21907"
+  paper_url: "https://arxiv.org/abs/2512.21907"
+  github: "latchbio/spatialbench"
+  org: "LatchBio"
+  major_lab: false
+  year: 2025
+  description: "SpatialBench Verified (V1) tests whether agents recover key biological findings in 115 tasks drawn from spatial transcriptomics workflows."
+  size: 115
+  task_type: "agentic"
+  metrics: ["pass rate"]
+  modality: "code"
+  leaderboard_url: "https://benchmarks.bio/spatial"
+- name: "TxBench-Ab"
+  domain: "Biology"
+  subdomain: "antibody-discovery"
+  paper_title: "TxBench–Antibody Discovery: Benchmarking AI Agents on Experimentally Grounded Decisions in Therapeutic Antibody Discovery"
+  arxiv_id: null
+  paper_url: "https://benchmarks.bio/papers/txbench-ab.pdf"
+  github: "latchbio/txbench-antibody-discovery"
+  org: "LatchBio"
+  major_lab: false
+  year: 2026
+  description: "Tests how agents interpret experimental evidence to make 100 decisions across ten areas of therapeutic antibody discovery."
+  size: 100
+  task_type: "agentic"
+  metrics: ["pass rate"]
+  modality: "code"
+  leaderboard_url: "https://benchmarks.bio/txbench-ab"
+- name: "TxBench-PP"
+  domain: "Biology"
+  subdomain: "preclinical-pharmacology"
+  paper_title: "TxBench-PP: Analyzing AI Agent Performance on Small-Molecule Preclinical Pharmacology"
+  arxiv_id: "2606.19245"
+  paper_url: "https://arxiv.org/abs/2606.19245"
+  github: "latchbio/txbench-pp"
+  org: "LatchBio"
+  major_lab: false
+  year: 2026
+  description: "Agents interpret assay data in 100 small-molecule pharmacology tasks covering target validation, compound properties and preclinical efficacy."
+  size: 100
+  task_type: "agentic"
+  metrics: ["pass rate"]
+  modality: "code"
+  leaderboard_url: "https://benchmarks.bio/txbench"
+- name: "VIALS"
+  domain: "Biology"
+  subdomain: "visual-reasoning"
+  paper_title: "VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences"
+  arxiv_id: "2608.21357"
+  paper_url: "https://arxiv.org/abs/2608.21357"
+  github: "Handshake-AI-Research/VIALS"
+  org: "Handshake AI Research"
+  major_lab: false
+  year: 2026
+  description: "Tests visual interpretation of experimental evidence in 161 questions about microscopy, gels, cytometry, molecular structures and other biological images."
+  hf_dataset: "handshake-ai-research/VIALS"
+  license: "CC-BY-4.0"
+  size: 161
+  access: "open"
+  task_type: "VQA"
+  metrics: ["accuracy"]
+  modality: "multimodal"
+  leaderboard_url: "https://joinhandshake.com/research/benchmarks/vials/"
 - name: "VirBench"
   domain: "Biology"
   subdomain: "agentic-genomics-retrieval"
@@ -2820,6 +3184,25 @@
   metrics: ["replication score"]
   modality: "code"
   homepage_url: "https://openai.com/index/paperbench/"
+- name: "PostTrainBench"
+  domain: "Agentic"
+  subdomain: "ai-research"
+  paper_title: "PostTrainBench: Can LLM Agents Automate LLM Post-Training?"
+  arxiv_id: "2603.08640"
+  paper_url: "https://arxiv.org/abs/2603.08640"
+  github: "aisa-group/PostTrainBench"
+  org: "ELLIS Institute Tübingen / Max Planck Institute for Intelligent Systems / University of Tübingen"
+  major_lab: false
+  year: 2026
+  description: "PostTrainBench v1.2 gives agents ten hours on one H100 to post-train a model for each of 24 pairings of four base models and six benchmarks."
+  license: "MIT"
+  size: 24
+  access: "open"
+  task_type: "agentic"
+  metrics: ["weighted average score"]
+  modality: "code"
+  leaderboard_url: "https://posttrainbench.com/"
+  homepage_url: "https://posttrainbench.com/blog/posttrainbench-1-2/"
 - name: "RE-Bench"
   domain: "Agentic"
   subdomain: "ml-research"
@@ -2891,6 +3274,22 @@
   modality: "code"
   leaderboard_url: "https://rexbench.com/"
   homepage_url: "https://rexbench.com/"
+- name: "RSI Bench"
+  domain: "Agentic"
+  subdomain: "ai-research"
+  paper_title: "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves"
+  arxiv_id: null
+  paper_url: "https://labs.scale.com/blog/rsi-bench"
+  github: "scaleapi/rsi-benchmark"
+  org: "Scale AI"
+  major_lab: false
+  year: 2026
+  description: "Agents improve working baselines under fixed compute budgets on 45 tasks across ten areas of AI research, with gains measured on hidden tests."
+  size: 45
+  task_type: "agentic"
+  metrics: ["mean normalized score"]
+  modality: "code"
+  leaderboard_url: "https://labs.scale.com/leaderboard/rsi-bench"
 - name: "SciAgentGym"
   domain: "Agentic"
   subdomain: "scientific-tool-use"
