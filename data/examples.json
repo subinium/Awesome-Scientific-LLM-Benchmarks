@@ -1450,30 +1450,30 @@
  ],
  "BioProBench": [
   {
-   "context": {
-    "purpose": "Maintain hESCs in optimal conditions for growth and differentiation.",
-    "prior_step": "Preparation of vitronectin-coated plates",
-    "next_step": "Daily medium exchange"
-   },
-   "corrupted_text": "Maintain hESCs in Nutristem medium on 0.5u/c m^2 vitronectin N-precoated tissue culture-treated plastic in a humidified incubator (37^°C,10%C0_2).",
-   "corrected_text": "Maintain hESCs in Nutristem medium on 0.5u/c m^2 vitronectin N-precoated tissue culture-treated plastic in a humidified incubator (37^°C,5%C0_2).",
-   "is_correct": false,
-   "type": "parameter",
-   "error_description": "CO2 concentration is critical for maintaining pH balance in the medium.",
-   "id": "TEST-ERR-000000"
+   "id": "TEST-PQA-000000",
+   "question": "Sedate the pig with midazolam (____ mg/kg, i.m.) and atropine (0.04 mg/kg, i.m.).",
+   "choices": [
+    "0.2",
+    "0.3",
+    "0.5",
+    "0.1",
+    "0.4"
+   ],
+   "answer": "0.3",
+   "type": "parameter"
   },
   {
-   "context": {
-    "purpose": "Prepare medium for plating hESCs with ROCK inhibitor to enhance cell survival.",
-    "prior_step": "Preparation of vitronectin-coated wells",
-    "next_step": "Plating of thawed hESCs"
-   },
-   "corrupted_text": "Prepare enough Nutristem media for plating (3 mL per 3 cm well of a 6-well plate) with 1:100 ROCK inhibitor.",
-   "corrected_text": "Prepare enough Nutristem media for plating (3 mL per 3 cm well of a 6-well plate) with 1:1000 ROCK inhibitor.",
-   "is_correct": false,
-   "type": "reagent",
-   "error_description": "ROCK inhibitor concentration is crucial for preventing apoptosis during cell dissociation.",
-   "id": "TEST-ERR-000001"
+   "id": "TEST-PQA-000001",
+   "question": "Dissolve tacrolimus tablets in hot water to create a ____ mg/mL solution.",
+   "choices": [
+    "10",
+    "15",
+    "25",
+    "30",
+    "20"
+   ],
+   "answer": "25",
+   "type": "reagent"
   }
  ],
  "BixBench": [
